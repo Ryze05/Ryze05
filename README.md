@@ -68,14 +68,15 @@
       <h4>Frameworks & Libraries</h4>
       <p>
         <img src="https://symfony.com/logos/symfony_black_03.svg" alt="symfony" width="40" height="40"/>
+        <img src="https://cdn.simpleicons.org/nestjs" alt="nest" width="40" height="40" />
       </p>
     </li>
-    <li>
+    <!--<li>
       <h5>Currently Learning</h5>
       <p>
         <img src="https://cdn.simpleicons.org/nestjs" alt="nest" width="40" height="40" />
       </p>
-    </li>
+    </li>-->
   </ul>
   
   <h3>📱 Mobile</h3>
