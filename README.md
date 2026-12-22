@@ -1,258 +1,65 @@
-**# README.md**<h1 align="center"><b>Hi, I'm Rommel Romero </b>
+<h1 align="center"><b>Hi, I'm Rommel Romero </b>
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
 </h1>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=Web+Developer;Movile+Developer;Frontend+Developer;Backend+Developer;">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=Full+Stack+Developer;Frontend+Developer;Backend+Developer;Mobile+Developer;">
   </a>
 </p>
 
-<div>  
-  <h2>ABOUT ME</h2>
-  
-  <ul>
-    <li>🧑‍💻 20 years old - <b>Castellón de la Plana, Spain</b></li>
-    <li>🎓 Graduated in <b>Development of Web Applications & Multi-platform Applications at IES EL CAMINÀS</b></li>
-    <!--<li>📚 Currently studying <b>Development of Multiplatform Applications at IES EL CAMINÀS</b></li>-->
-    <li>💻 Passionate about <b>web and movile development, front-end & back-end technologies</b></li>
-    <li>🔐 Planning to specialize in <b>Artificial intelligence and big data at IES EL CAMINÀS</b></li>
-    <li>🚀 Always <b>learning and improving</b> my coding skills</li>
-  </ul>
+<p align="center">
+  Full Stack Developer based in Castellón, Spain, working mainly with <b>TypeScript, React, Next.js and NestJS</b>, plus mobile apps in <b>Kotlin</b>.<br>
+  Currently specializing in <b>Artificial Intelligence and Big Data</b>. Open to work.
+</p>
 
-  <h2>CURRENT SKILLS</h2>
+<p align="center">
+  <a href="https://rommelromero.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/rommel-romero">LinkedIn</a> · <a href="mailto:rrommel5@gmail.com">rrommel5@gmail.com</a>
+</p>
 
-  <h3>🎨 Frontend</h3>
-  <ul>
-    <li>
-      <h4>Languages</h4>
-      <p>
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-        &nbsp;&nbsp;&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-        &nbsp;&nbsp;&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-        &nbsp;&nbsp;&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-      </p>
-    </li>
-    <li>
-      <h4>Frameworks & Libraries</h4>
-      <p>
-        <img src="https://cdn.simpleicons.org/react/61DAFB" alt="react" width="40" height="40" />
-        &nbsp;&nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" alt="next" width="40" height="40" />
-        &nbsp;&nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/bootstrap/7952B3" alt="bootstrap" width="40" height="40" />
-        &nbsp;&nbsp;&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original-wordmark.svg" alt="jquery" width="40" height="40"/>
-      </p>
-    </li>
-    <li>
-      <h5>Currently Learning</h5>
-      <p>
-        <img src="https://cdn.simpleicons.org/astro/FF5D01" alt="astro" width="40" height="40" />
-      </p>
-    </li>
-  </ul>
-  
-  <h3>🛠 Backend</h3>
-  <ul>
-    <li>
-      <h4>Languages</h4>
-      <p>
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-      </p>
-    </li>
-    <li>
-      <h4>Frameworks & Libraries</h4>
-      <p>
-        <img src="https://symfony.com/logos/symfony_black_03.svg" alt="symfony" width="40" height="40"/>
-        <img src="https://cdn.simpleicons.org/nestjs" alt="nest" width="40" height="40" />
-      </p>
-    </li>
-    <!--<li>
-      <h5>Currently Learning</h5>
-      <p>
-        <img src="https://cdn.simpleicons.org/nestjs" alt="nest" width="40" height="40" />
-      </p>
-    </li>-->
-  </ul>
-  
-  <h3>📱 Mobile</h3>
-  <ul>
-    <li>
-      <h4>Languages</h4>
-      <p>
-        <img src="https://cdn.simpleicons.org/kotlin/7F52FF" alt="kotlin" width="40" height="40" />
-      </p>
-    </li>
-    <li>
-      <h4>UI</h4>
-    <p>
-      <img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" alt="jetpack compose" width="40" height="40" />
-    </p>
-  </li>
-</ul>
+## 🛠 Tech Stack
 
-  
-  <h3>🗄️ Databases</h3>
-  <ul>
-    <li>
-      <h4>Relational Databases</h4>
-      <p>
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-        &nbsp;&nbsp;&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>  
-      </p>
-    </li>
-    <li>
-      <h4>Non-relational Databases</h4>
-      <p>
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-        &nbsp;&nbsp;&nbsp;
-        <!--<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/>-->
-      </p>
-    </li>
-  </ul>
-  
-  <h3>🧑‍💻 Version Control</h3>
-  <p>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-    &nbsp;&nbsp;&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original-wordmark.svg" alt="github" width="40" height="40"/>
-  </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" title="React" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/nextdotjs/888888" alt="Next.js" title="Next.js" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/nestjs/E0234E" alt="NestJS" title="NestJS" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="Spring Boot" title="Spring Boot" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/kotlin/7F52FF" alt="Kotlin" title="Kotlin" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" alt="Jetpack Compose" title="Jetpack Compose" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" title="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/supabase/3FCF8E" alt="Supabase" title="Supabase" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/prisma/5A67D8" alt="Prisma" title="Prisma" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" title="PHP" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/symfony/888888" alt="Symfony" title="Symfony" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/astro/FF5D01" alt="Astro" title="Astro" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/bootstrap/7952B3" alt="Bootstrap" title="Bootstrap" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg" alt="jQuery" title="jQuery" width="40" height="40"/>
+</p>
 
-  <h3>⚙️ DevOps</h3>
-  <p>
-    <!--<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-    &nbsp;&nbsp;&nbsp;-->
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  </p>
+## 🚀 Featured Projects
 
-  <h2>SOFT SKILLS</h2>
-  <ul>
-    <li>🤝 Team Collaboration</li>
-    <li>🧩 Problem Solving</li>
-    <li>🗣️ Fast learning</li>
-    <li>⏰ Time Management</li>
-  </ul>
+| Project | What it does | Stack |
+|---|---|---|
+| [**Collaborative Project Manager**](https://github.com/Ryze05/project_manager2) | Team projects with roles, task board, comments, email invitations and metrics. JWT auth and tests. | NestJS · Next.js · PostgreSQL · Prisma |
+| [**Personal Finance Manager**](https://github.com/Ryze05/gestor_financiero_personal) | Income, expenses and EUR/USD transfers with a dashboard. MCP server for natural-language use. | NestJS · Next.js · PostgreSQL · MCP |
+| [**FormaFit**](https://github.com/Ryze05/FormaFit) | Android fitness app with on-device pose detection and AI-generated routines. | Kotlin · Compose · TensorFlow Lite · Supabase |
+| [**Balatro Web Clone**](https://github.com/Ryze05/balatro_project) ([demo](https://balatro-project.vercel.app)) | Browser card game with shop, jokers and saved games. | React 19 · TypeScript · Vite |
+| [**Multiplatform Project Manager**](https://github.com/Ryze05/projectManager) | Project management with real-time chat. Team project with Víctor Hernández González. | Kotlin Multiplatform · Ktor · Supabase |
 
-  <h2>PROJECTS</h2>
-    <h3>Frontend projects</h3>
-      <div>
-        <h4>E-commerce (bootstrap)</h4>
-        <table>
-          <tr>
-            <th>Link</th>
-            <th>Repository</th>
-          </tr>
-          <tr>
-            <td>https://quicktrade1.netlify.app</td>
-            <td>https://github.com/Ryze05/e-commerce</td>
-          </tr>
-        </table>
-      </div>
-      <div>
-        <h4>Landing Startup (astro)</h4>
-        <table>
-          <tr>
-            <th>Link</th>
-          </tr>
-          <tr>
-            <td>https://github.com/Ryze05/Ryzeck-Landing-Page</td>
-          </tr>
-        </table>
-      </div>
-      <h3>Backend projects</h3>
-      <div>
-        <h4>Clon tinder (Symfony - mySql)</h4>
-        <table>
-          <tr>
-            <th>Repository</th>
-          </tr>
-          <tr>
-            <td>https://github.com/Ryze05/symfony-tinder</td>
-          </tr>
-        </table>
-        <h4>Eventpass backend (spring boot - mySql)</h4>
-        <table>
-          <tr>
-            <th>Repository</th>
-          </tr>
-          <tr>
-            <td>https://github.com/Ryze05/eventpass-backend</td>
-          </tr>
-        </table>
-        <h4>API Sneakers (NestJS - mongo)</h4>
-        <table>
-          <tr>
-            <th>Repository</th>
-          </tr>
-          <tr>
-            <td>https://github.com/Ryze05/sneackersAPI</td>
-          </tr>
-        </table>
-      </div>
-      <h3>Movile projects</h3>
-      <div>
-        <h4>FormaFit (kotlin - supabase - movenet - groq API)</h4>
-        <table>
-          <tr>
-            <th>Repository</th>
-          </tr>
-          <tr>
-            <td>https://github.com/Ryze05/FormaFit</td>
-          </tr>
-        </table>
-      </div>
-      <div>
-        <h4>Project Manager (kotlin multiplatform - supabase)</h4>
-        <table>
-          <tr>
-            <th>Repository</th>
-          </tr>
-          <tr>
-            <td>https://github.com/Ryze05/projectManager</td>
-          </tr>
-        </table>
-      </div>
-      <div>
-        <h4>Eventpass frontend (kotlin)</h4>
-        <table>
-          <tr>
-            <th>Repository</th>
-          </tr>
-          <tr>
-            <td>https://github.com/Ryze05/eventpass-frontend</td>
-          </tr>
-        </table>
-      </div>
-      <h3>AI projects</h3>
-      <div>
-        <h4>AI Math Assistant CLI</h4>
-        <table>
-          <tr>
-            <th>Repository</th>
-          </tr>
-          <tr>
-            <td>https://github.com/Ryze05/python_chatbot</td>
-          </tr>
-        </table>
-      </div>
-      
+## 📂 More Projects
 
-  <h2>CONTACT ME</h2>
-  <ul>
-    <li>
-      <p>
-        <a href="https://www.linkedin.com/in/rommel-romero">Mi linkedin</a>
-      </p>
-    </li>
-    <li>
-      <p>
-        rrommel5@gmail.com
-      </p>
-    </li>
-  </ul>
-</div>
+- [**EventPass**](https://github.com/Ryze05/eventpass-backend): event management backend (Spring Boot, MySQL) and its [mobile app](https://github.com/Ryze05/eventpass-frontend).
+- [**Math Assistant CLI**](https://github.com/Ryze05/python_chatbot): Python math assistant running a local model with Ollama.
+- [**Sneakers API**](https://github.com/Ryze05/sneakersAPI): REST API with NestJS and MongoDB.
+- [**Symfony Blog**](https://github.com/Ryze05/BlogSymfony): blog with user registration, login and admin area (PHP, Symfony).
+- [**Symfony Tinder**](https://github.com/Ryze05/symfony-tinder): Tinder clone built with Symfony and MySQL.
+- [**PHP Blog**](https://github.com/Ryze05/blog_php): blog written in plain PHP, without frameworks.
+- [**QuickTrade**](https://github.com/Ryze05/Interfaz_ecommerce) ([demo](https://quicktrade1.netlify.app)): e-commerce front end with Bootstrap and jQuery.
+- [**Landing Page**](https://github.com/Ryze05/Ryzeck-Landing-Page): startup landing page built with Astro.
